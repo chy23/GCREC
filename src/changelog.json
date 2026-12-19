@@ -1,5 +1,12 @@
 [
   {
+    "version": "v-0fd43c6",
+    "date": "2026-11-19",
+    "title": "Feat: 解除 gemini-4-hydrogen 調用確認彈窗，納入第一梯隊自動無感備援",
+    "details": "常規系統更新或效能優化",
+    "bugs": "無"
+  },
+  {
     "version": "v-0cfeca7",
     "date": "2026-11-19",
     "title": "Feat: 更新 API 模型調用順序為 Gemini 4 旗艦系列並強制調用前詢問",
@@ -341,12 +348,5 @@
     "title": "Fix: 使用 PapaParse 修復本地模型分塊邏輯，避免跨行長訊息被腰斬導致同一事件重複紀錄",
     "details": "常規系統更新或效能優化",
     "bugs": "系統修正：Fix: 使用 PapaParse 修復本地模型分塊邏輯，避免跨行長訊息被腰斬導致同一事件重複紀錄"
-  },
-  {
-    "version": "v-3737d48",
-    "date": "2026-08-16",
-    "title": "Fix: 修正 processFiles 中 generatedText 變數未宣告導致的 ReferenceError",
-    "details": "常規系統更新或效能優化",
-    "bugs": "系統修正：Fix: 修正 processFiles 中 generatedText 變數未宣告導致的 ReferenceError"
   }
 ]
